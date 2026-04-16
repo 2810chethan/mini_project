@@ -1,0 +1,101 @@
+Name,Age,City,Food,Price,Rating
+Priya,38,Bangalore,Pizza,104,1.4
+Ravi,31,Chennai,Fried Rice,207,3.5
+Ravi,40,Hyderabad,Burger,304,1.9
+Amit,41,Hyderabad,Dosa,287,4.1
+Ravi,28,Hyderabad,Dosa,173,2.8
+Amit,32,Chennai,Pizza,298,5.0
+Sita,42,Hyderabad,Fried Rice,421,1.9
+Sita,43,Bangalore,Biryani,287,1.0
+Ravi,47,Chennai,Dosa,428,1.9
+Ravi,27,Bangalore,Fried Rice,184,1.0
+Amit,28,Hyderabad,Burger,129,4.4
+Sita,39,Bangalore,Fried Rice,354,4.6
+Amit,44,Bangalore,Fried Rice,287,2.2
+Ravi,18,Chennai,Dosa,104,2.4
+Ravi,31,Hyderabad,Burger,462,1.7
+Ravi,48,Bangalore,Burger,357,1.6
+John,31,Hyderabad,Biryani,186,3.3
+Amit,47,Chennai,Pizza,310,3.3
+Sita,20,Chennai,Burger,427,2.9
+Sita,47,Chennai,Burger,249,3.1
+John,42,Chennai,Fried Rice,453,3.3
+Ravi,19,Chennai,Dosa,262,3.9
+Amit,39,Chennai,Pizza,269,4.1
+Amit,36,Hyderabad,Pizza,141,2.9
+Amit,42,Chennai,Biryani,394,4.5
+Sita,50,Hyderabad,Dosa,160,4.4
+Priya,27,Chennai,Pizza,295,1.9
+Priya,20,Chennai,Pizza,211,3.6
+Sita,31,Bangalore,Pizza,215,4.5
+Ravi,26,Hyderabad,Fried Rice,169,1.6
+Sita,26,Hyderabad,Fried Rice,430,1.1
+Amit,34,Chennai,Burger,135,4.4
+Priya,25,Bangalore,Fried Rice,269,2.0
+Priya,28,Bangalore,Dosa,371,4.9
+Amit,36,Bangalore,Pizza,416,2.4
+Ravi,31,Hyderabad,Burger,385,3.9
+Ravi,29,Bangalore,Burger,478,3.6
+Ravi,44,Hyderabad,Pizza,379,1.2
+John,28,Bangalore,Biryani,445,5.0
+Priya,45,Chennai,Burger,304,2.3
+Sita,32,Bangalore,Pizza,165,1.2
+Ravi,22,Bangalore,Pizza,328,5.0
+John,41,Bangalore,Burger,227,2.4
+Amit,39,Hyderabad,Burger,386,3.8
+Ravi,31,Chennai,Dosa,325,4.6
+Amit,36,Bangalore,Fried Rice,427,2.9
+Sita,34,Chennai,Dosa,255,4.1
+Priya,35,Hyderabad,Burger,233,4.2
+Ravi,25,Bangalore,Fried Rice,473,2.3
+John,32,Hyderabad,Biryani,455,2.4
+Sita,43,Bangalore,Fried Rice,236,1.6
+John,18,Bangalore,Burger,101,3.8
+Ravi,37,Bangalore,Burger,118,3.5
+Sita,19,Bangalore,Biryani,112,3.1
+Sita,30,Chennai,Burger,140,1.4
+Priya,29,Chennai,Fried Rice,206,1.9
+Ravi,41,Chennai,Pizza,351,4.2
+Priya,41,Chennai,Fried Rice,388,2.2
+Amit,24,Bangalore,Burger,337,4.0
+Sita,22,Hyderabad,Dosa,167,2.6
+John,28,Hyderabad,Burger,159,3.8
+Sita,42,Hyderabad,Biryani,200,2.5
+Sita,41,Chennai,Dosa,402,1.3
+John,33,Hyderabad,Biryani,202,2.3
+Sita,35,Chennai,Burger,130,4.9
+Priya,45,Hyderabad,Biryani,425,1.1
+Sita,28,Hyderabad,Biryani,205,1.8
+Amit,37,Bangalore,Dosa,322,1.1
+Sita,42,Hyderabad,Pizza,346,3.6
+John,28,Bangalore,Biryani,477,3.4
+Amit,21,Bangalore,Biryani,167,3.7
+Priya,38,Chennai,Burger,176,2.3
+Priya,20,Chennai,Burger,370,4.6
+Amit,32,Bangalore,Dosa,454,2.6
+Priya,24,Bangalore,Pizza,192,1.9
+Sita,39,Chennai,Dosa,473,4.2
+John,44,Bangalore,Dosa,171,4.6
+Sita,22,Hyderabad,Biryani,262,4.4
+Sita,31,Chennai,Pizza,398,1.4
+John,42,Hyderabad,Dosa,289,4.5
+Sita,40,Chennai,Dosa,351,3.7
+Ravi,23,Hyderabad,Pizza,335,2.1
+John,42,Bangalore,Fried Rice,102,4.5
+Priya,42,Chennai,Fried Rice,469,3.7
+Priya,21,Bangalore,Pizza,150,3.4
+Amit,31,Chennai,Dosa,415,4.8
+Amit,29,Hyderabad,Burger,198,1.7
+Amit,35,Bangalore,Dosa,348,2.2
+John,23,Bangalore,Biryani,290,2.3
+Priya,37,Hyderabad,Biryani,116,2.3
+Ravi,23,Chennai,Burger,429,2.7
+Priya,28,Chennai,Fried Rice,100,3.8
+Sita,36,Hyderabad,Fried Rice,498,2.8
+John,33,Chennai,Dosa,208,4.1
+Ravi,26,Hyderabad,Pizza,500,4.0
+Amit,28,Bangalore,Burger,108,2.0
+Ravi,34,Chennai,Pizza,479,3.5
+Amit,46,Chennai,Dosa,138,1.8
+Priya,37,Hyderabad,Burger,365,3.5
+John,35,Bangalore,Biryani,473,2.8
